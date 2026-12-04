@@ -44,7 +44,7 @@ I enjoy transforming ideas into practical applications, learning new technologie
 
 * 🤖 Artificial Intelligence & LLMs
 * 🐍 Python Development
-*  Backend Development
+* ⚙️ Backend Development
 * 🧠 Data Structures & Algorithms
 * 🌐 Full Stack Web Development
 
