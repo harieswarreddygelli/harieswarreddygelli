@@ -44,7 +44,7 @@ I enjoy transforming ideas into practical applications, learning new technologie
 
 * 🤖 Artificial Intelligence & LLMs
 * 🐍 Python Development
-* ☕ Java & Backend Development
+*  Backend Development
 * 🧠 Data Structures & Algorithms
 * 🌐 Full Stack Web Development
 
@@ -70,13 +70,13 @@ I enjoy transforming ideas into practical applications, learning new technologie
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,javascript" />
+  <img src="https://skillicons.dev/icons?i=python,c,javascript" />
 </p>
 
 ### Web & Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,flask" />
+  <img src="https://skillicons.dev/icons?i=html,css,flask,django" />
 </p>
 
 ### Database
@@ -144,32 +144,36 @@ A locally running ChatGPT-style application designed for intelligent conversatio
 
 <td width="50%" valign="top">
 
-## 🔧 ServiceHub
+## 🛠️ ServiceHub
 
-### Home Repair Booking Platform.
+### Repair Booking & Technician Management Platform
 
-A web application designed to simplify the process of booking professional repair services for household appliances.
+A full-stack repair booking platform featuring automated technician dispatch, on-site OTP verification, and production-grade security.
 
 #### ✨ Highlights
-
 * 📅 Service appointment scheduling
 * 👨‍🔧 Electrician & mechanic booking
 * 📝 Service request management
-* 🗄️ Database integration
 * 🔄 Request tracking
-* ⚙️ Backend service handling
+* 🤖 NumPy technician allocation
+* 🔐 6-digit Arrival OTP gate
+* 📊 Pandas & Chart.js analytics
+
 
 #### 🛠️ Built With
 
-`Java` `Spring Boot`
-`HTML` `CSS` `MySQL`
+`Python` `Django`  `MySQL`
+`NumPy` `Pandas` ` CSS` `JavaScript`
 
 <br>
 
 <a href="https://github.com/harieswarreddygelli/ServiceHub">
-  <img src="https://img.shields.io/badge/View_Project-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+</td>
+
+</td>
 </td>
 
 </tr>
